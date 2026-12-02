@@ -2,6 +2,8 @@
 
 A classic Snake game built for the terminal using [Bend](https://github.com/HigherOrderCO/Bend), featuring parallel rendering, formal invariant verification, and interactive TUI gameplay.
 
+[![asciicast](https://asciinema.org/a/FMrRv0isbMIdNhsU.svg)](https://asciinema.org/a/FMrRv0isbMIdNhsU)
+
 ---
 
 ## Quick Start: Install to PATH & Auto-Update (Linux)
