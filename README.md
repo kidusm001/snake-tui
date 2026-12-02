@@ -2,7 +2,7 @@
 
 A classic Snake game built for the terminal using [Bend](https://github.com/HigherOrderCO/Bend), featuring parallel rendering, formal invariant verification, and interactive TUI gameplay.
 
-![Snake TUI Demo](demo.gif)
+[![Snake TUI Demo](demo.gif)](https://asciinema.org/a/FMrRv0isbMIdNhsU)
 
 ---
 
